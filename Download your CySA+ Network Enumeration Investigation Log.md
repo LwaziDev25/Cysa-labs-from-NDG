@@ -4,7 +4,6 @@
 **Documentation date:** 26 December 2026  
 **Evidence status:** Notes based on the learner's descriptions and lab excerpts. Actual command outputs and screenshots have not yet been supplied.  
 
-> This log records only the work described in our conversation. Do not treat suggested commands or illustrative scenarios as completed tests. Add original screenshots and sanitised outputs from your own authorised lab. Do not reproduce proprietary lab instructions.
 
 ## Investigation 01: Identifying the pfSense firewall
 
